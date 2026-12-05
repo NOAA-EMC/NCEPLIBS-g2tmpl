@@ -11,6 +11,10 @@ project(
   VERSION ${pVersion}
   LANGUAGES C Fortran)
 
+if(CMAKE_C_COMPILER_ID STREQUAL "NVHPC" OR CMAKE_Fortran_COMPILER_ID STREQUAL "NVHPC")
+  message(WARNING "NVHPC compiler support is experimental and is not officially supported.")
+endif()
+
 include(GNUInstallDirs)
 
 # Handle user build options.
