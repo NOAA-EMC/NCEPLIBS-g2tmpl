@@ -28,7 +28,6 @@ endif()
 
 # If the user wants documentation, find doxygen and add docs dir.
 if(ENABLE_DOCS)
-  find_package(Doxygen REQUIRED)
   add_subdirectory(docs)  
 endif()
 

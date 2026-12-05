@@ -1,4 +1,4 @@
-@mainpage
+# NCEPLIBS-g2tmpl {#g2tmpl-main}
 
 # Introduction
 
@@ -243,9 +243,4 @@ This file updates “Product Definition Templates” used in Section 4
 * params.F90
 This file updates the available parameters in GRIB2 tables.
 * New file as needed (e.g., new compression, new feature, …)
-
-## Documentation for Previous Versions of NCEPLIBS-g2tmpl
-
-* [NCEPLIBS-g2tmpl Version 1.11.0](ver-1.11.0/index.html)
-* [NCEPLIBS-g2tmpl Version 1.10.0](ver-1.10.0/index.html)
 
