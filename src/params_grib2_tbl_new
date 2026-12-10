@@ -176,6 +176,7 @@
    0   1   193   1 CFRZR
    0  20    54   0 CGDRC
    0  20    53   0 CGPRC
+   2   4    46   0 CHAINES
   10   0    76   0 CHNCK
    0   1   147   0 CHPRECIP
   10   3     2   0 CH
@@ -187,9 +188,13 @@
   10   2    12   0 CICES
    0   6     0   0 CICE
    0  19   208   1 CIFLT
+   0  19    54   0 CIGHAIL
    0  19   224   1 CIGHAIL
+   0  19    56   0 CIGSVR
    0  19   226   1 CIGSVR
+   0  19    53   0 CIGTOR
    0  19   223   1 CIGTOR
+   0  19    55   0 CIGWIND
    0  19   225   1 CIGWIND
    0   1    82   0 CIMIXR
    0  20    66   0 CINCLDSP
@@ -294,7 +299,9 @@
    3   1    17   0 CSKYRAD
    0   1    36   0 CSNOW
    0   1   195   1 CSNOW
+  20   3    18   0 CSPPCAPF
   20   3     8   0 CSPPCAP
+  20   3    19   0 CSPPDEN
   20   3     9   0 CSPPROD
    0   1    58   0 CSRATE
    0   1    55   0 CSRWE
@@ -509,6 +516,7 @@
   20   1     5   0 FALPRATE
    2   4     3   0 FBAREA
    2   4    10   0 FBUPINX
+   2   4    47   0 FCOMBR
    0   6    37   0 FCONPC
   10   0    81   0 FCVOCEAN
    2   4    32   0 FDLMC
@@ -548,10 +556,15 @@
    2   4     4   0 FOSINDX
    0   1    67   0 FPRATE
    0   6    32   0 FRACCC
+   2   4    48   0 FRADPOWDEN
    2   4    36   0 FRADPOW
    0   1    43   0 FRAIN
    0   1   202   1 FRAIN
+  20   6     0   0 FRCAPP
+  20   6     4   0 FRCAPR
+  20   6     2   0 FRCGRP
    1   2    22   0 FRCRF
+  20   6     6   0 FRCWC
    4   5     2   0 FREQ
   10   0    63   0 FREWWW
   10   0    17   0 FRICVW
@@ -629,6 +642,7 @@
    0   6     5   0 HCDC
    0   6    26   0 HCONCB
    0   6    27   0 HCONCT
+   2   4    45   0 HDWI
    0   0    12   0 HEATX
    4   8     6   0 HELCOR
   10   3    18   0 HFLUXCOR
@@ -1107,7 +1121,9 @@
    0  16   192   1 REFZR
    0   2    13   0 RELD
    0   2    12   0 RELV
+  20   3    10   0 RENPCAPF
   20   3     0   0 RENPCAP
+  20   3    11   0 RENPDEN
   20   3     1   0 RENPPROD
    0  16     3   0 RETOP
    0  16   197   1 RETOP
@@ -1366,7 +1382,9 @@
    2   3    28   0 SNOWTMP
   10   2    13   0 SNOWTSI
    0   1   222   1 SNOWT
+  20   3    16   0 SNPVPCAPF
   20   3     6   0 SNPVPCAP
+  20   3    17   0 SNPVPDEN
   20   3     7   0 SNPVPPROD
   10   2    18   0 SNSIHC
   10   2    16   0 SNVOLSI
@@ -1404,7 +1422,9 @@
    0   1    66   0 SPRATE
    2   4    16   0 SPRDCOMP
    4   2     7   0 SPRDF
+  20   3    14   0 SPVPCAPF
   20   3     4   0 SPVPCAP
+  20   3    15   0 SPVPDEN
   20   3     5   0 SPVPPROD
    3   0     3   0 SPWAT
   20   4    55   0 SQLNHI
@@ -1560,6 +1580,10 @@
    0  19    43   0 TLTHEIGH
    0   6     9   0 TMAXT
    0   0     4   0 TMAX
+  20   6     1   0 TMINAPP
+  20   6     5   0 TMINAPR
+  20   6     3   0 TMINGRP
+  20   6     7   0 TMINWC
    0   0     5   0 TMIN
    0   0    29   0 TMPADV
    0   0     9   0 TMPA
@@ -1768,6 +1792,7 @@
    0  21     4   0 WATENTHALPY
   10   4    16   0 WATERDEN
    2   0   236   1 WATERSA
+  10   4    59   0 WATPDENAR
   10   4    20   0 WATPDENA
   10   4    19   0 WATPDEN
   10   4    18   0 WATPTEMP
@@ -1819,7 +1844,9 @@
    0   2    70   0 WINDERO
    0   2    33   0 WINDF
   20   4    60   0 WINDHI
+  20   3    12   0 WINDPCAPF
   20   3     2   0 WINDPCAP
+  20   3    13   0 WINDPDEN
   20   3     3   0 WINDPPROD
    0  19   199   1 WINDPROB
    0   2    49   0 WINDSTR
