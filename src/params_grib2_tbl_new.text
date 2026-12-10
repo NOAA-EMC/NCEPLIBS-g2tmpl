@@ -34,6 +34,8 @@
 !2026-01-29         B. BLAKE         Added new parameters
 !2026-03-03         B. BLAKE         Added new parameter
 !2026-06-11         B. BLAKE         Added new parameters
+!2026-12-10         B. BLAKE         Added new parameters, and
+!                                    new table 4.2-20-6
 !
 !
 !GRIB2 parameter table for all disciplines and categories
@@ -973,6 +975,11 @@
    0  19    51   0 VISPCP
 !  Added new parameters on 11/24/2025
    0  19    52   0 HAILKEF
+!  Added new parameters on 12/10/2026
+   0  19    53   0 CIGTOR
+   0  19    54   0 CIGHAIL
+   0  19    55   0 CIGWIND
+   0  19    56   0 CIGSVR
 !  NCEP Local use
    0  19   192   1 MXSALB
    0  19   193   1 SNFALB
@@ -1509,6 +1516,11 @@
 !  Added new parameters on 11/24/2025
    2   4    43   0 FDPROB
    2   4    44   0 IGNLTNG
+!  Added new parameters on 12/10/2026
+   2   4    45   0 HDWI
+   2   4    46   0 CHAINES
+   2   4    47   0 FCOMBR
+   2   4    48   0 FRADPOWDEN
 !
 !  Added new Discipline 2 category 5 in 8/26/2015
 !
@@ -2173,6 +2185,8 @@
   10   4    56   0 SEAUMT
   10   4    57   0 SEAAGE
   10   4    58   0 DSWRFSEA
+!  Added new parameters on 12/10/2026
+  10   4    59   0 WATPDENAR
 !  NCEP Local use
   10   4   192   1 WTMPC
   10   4   193   1 SALIN
@@ -2237,6 +2251,17 @@
   20   3     7   0 SNPVPPROD
   20   3     8   0 CSPPCAP
   20   3     9   0 CSPPROD
+!  Added new parameters on 12/10/2026
+  20   3    10   0 RENPCAPF
+  20   3    11   0 RENPDEN
+  20   3    12   0 WINDPCAPF
+  20   3    13   0 WINDPDEN
+  20   3    14   0 SPVPCAPF
+  20   3    15   0 SPVPDEN
+  20   3    16   0 SNPVPCAPF
+  20   3    17   0 SNPVPDEN
+  20   3    18   0 CSPPCAPF
+  20   3    19   0 CSPPDEN
 !
 ! GRIB2 - TABLE 4.2-20-4 PARAMETERS FOR DISCIPLINE 20 CATEGORY 4
 !
@@ -2327,6 +2352,17 @@
   20   5    22   0 SAMINHI
   20   5    23   0 SLRHI
   20   5    24   0 EUTROPHI
+!
+! GRIB2 - TABLE 4.2-20-5 PARAMETERS FOR DISCIPLINE 20 CATEGORY 5
+!
+  20   6     0   0 FRCAPP
+  20   6     1   0 TMINAPP
+  20   6     2   0 FRCGRP
+  20   6     3   0 TMINGRP
+  20   6     4   0 FRCAPR
+  20   6     5   0 TMINAPR
+  20   6     6   0 FRCWC
+  20   6     7   0 TMINWC
 !
 ! GRIB2 - TABLE 4.2-191-0 PARAMETERS FOR DISCIPLINE 191 CATEGORY 0
 !
